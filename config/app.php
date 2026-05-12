@@ -123,4 +123,10 @@ return [
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
 
+    'aliases' => [
+        'Alert' => \Orchid\Support\Facades\Alert::class,
+        'Orchid' => \Orchid\Support\Facades\Orchid::class,
+        'Dashboard' => \Orchid\Support\Facades\Dashboard::class,
+    ],
+
 ];
