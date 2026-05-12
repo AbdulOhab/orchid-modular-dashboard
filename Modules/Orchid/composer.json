@@ -1,0 +1,39 @@
+{
+    "name": "orchid/platform",
+    "description": "Orchid Platform - integrated as module",
+    "type": "laravel-module",
+    "require": {
+        "orchid/blade-icons": "^4.0",
+        "tabuna/breadcrumbs": "^4.0 || ^5.0 || ^6.0",
+        "twbs/bootstrap-icons": "^1.10",
+        "watson/active": "^7.0",
+        "laravel/scout": "^9.0 || ^10.0 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Orchid\\Access\\": "Src/Access/",
+            "Orchid\\Alert\\": "Src/Alert/",
+            "Orchid\\Attachment\\": "Src/Attachment/",
+            "Orchid\\Filters\\": "Src/Filters/",
+            "Orchid\\Metrics\\": "Src/Metrics/",
+            "Orchid\\Platform\\": "Src/Platform/",
+            "Orchid\\Presenter\\": "Src/Presenter/",
+            "Orchid\\Screen\\": "Src/Screen/",
+            "Orchid\\Support\\": "Src/Support/"
+        },
+        "files": [
+            "Src/Support/helpers.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Orchid\\Platform\\Providers\\FoundationServiceProvider"
+            ],
+            "aliases": {
+                "Alert": "Orchid\\Support\\Facades\\Alert",
+                "Orchid": "Orchid\\Support\\Facades\\Orchid"
+            }
+        }
+    }
+}
